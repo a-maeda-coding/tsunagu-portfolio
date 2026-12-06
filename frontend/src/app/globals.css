@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fcfaf6;
+  --foreground: #1f1a14;
+
+  /* 主ボタンの塗り(落ち着いたマスタードイエロー)と、その上の文字 */
+  --primary: #ddbb70;
+  --primary-hover: #cfa95c;
+  --primary-light: #f7efdc;
+  --on-primary: #211400;
+
+  /* アクセント: 薄い背景の上で、文字(accent)や枠線(accent-border)として使う濃い金茶 */
+  --accent: #8a5f12;
+  --accent-border: #b8862b;
+
+  --surface: #fffdf9;
+
+  --border: #e3d8c4;
+  --muted: #6b6256;
+
+  /* カードの縦線(-)と背景(-light)。強調したい内容を、色の濃淡で目立たせる */
+  --coral: #f4a7a0;
+  --coral-light: #fcebe8;
+  --sage: #a3bfaa;
+  --sage-light: #eef3ef;
+  --mustard: #ddbb70;
+  --mustard-light: #f8f1de;
+
+  --error: #c24141;
+  --error-background: #fdf2f2;
+
+  --danger: #b4544b;
+  --danger-hover: #98433d;
+}
+
+/* 文字サイズ: 補足や注意の文も読みやすいよう、全画面で一段大きくする。
+   text-sm(補足・注意・ラベル)は14px→16px、text-xs(特に小さい補足)は12px→14px */
+@theme {
+  --text-xs: 0.875rem;
+  --text-xs--line-height: 1.43;
+  --text-sm: 1rem;
+  --text-sm--line-height: 1.5;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-light: var(--primary-light);
+  --color-on-primary: var(--on-primary);
+
+  --color-accent: var(--accent);
+  --color-accent-border: var(--accent-border);
+
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+
+  --color-coral: var(--coral);
+  --color-coral-light: var(--coral-light);
+  --color-sage: var(--sage);
+  --color-sage-light: var(--sage-light);
+  --color-mustard: var(--mustard);
+  --color-mustard-light: var(--mustard-light);
+
+  --color-error: var(--error);
+  --color-error-background: var(--error-background);
+
+  --color-danger: var(--danger);
+  --color-danger-hover: var(--danger-hover);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+/* 見出しは太字にそろえる(文字の読みやすさ・画面の区切りをはっきりさせる)。
+   @layerの外に書くことで、各画面のfont-semiboldより優先される */
+h1,
+h2,
+h3 {
+  font-weight: 700;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}

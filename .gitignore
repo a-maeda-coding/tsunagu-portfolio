@@ -1,0 +1,40 @@
+# ---- Node.js / Frontend (Next.js) ----
+node_modules/
+.next/
+out/
+npm-debug.log*
+frontend/next-env.d.ts
+frontend/*.tsbuildinfo
+
+# ---- Python / Backend (FastAPI) ----
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- 環境変数（Secretを含む実値ファイル） ----
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+
+# ---- ローカルDB・ログ ----
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# ---- 秘密鍵・証明書候補 ----
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
